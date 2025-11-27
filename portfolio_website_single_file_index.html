@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بورتفوليو - MrMusic (Video Editor)</title>
+  <meta name="description" content="Portfolio of a video editor — عرض أعمال موشن، فيديو إيديتنج وContact." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#dba94a;--muted:#9aa4b2;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box;font-family: 'Segoe UI', Tahoma, Arial, sans-serif}
+    body{margin:0;background:linear-gradient(180deg,#071025 0%, #0f1724 100%);color:#e6eef6}
+    .wrap{max-width:1100px;margin:28px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;border-radius:10px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:20px}
+    .main{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:14px}
+    .hero{display:flex;gap:16px;align-items:center}
+    .bio{flex:1}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{padding:10px 14px;border-radius:8px;background:var(--accent);color:#071025;text-decoration:none;font-weight:700}
+    .gallery{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+    .card{background:var(--card);padding:10px;border-radius:10px;overflow:hidden}
+    .card video, .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    aside{position:sticky;top:24px;background:var(--card);padding:18px;border-radius:12px}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    label{font-size:13px;color:var(--muted)}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}.aside{order:2}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">MM</div>
+      <div>
+        <h1>MrMusic — Video Editor & Motion Designer</h1>
+        <p class="lead">عرض مختصر لأفضل أعمالي — تحميل سريع وتشغيل مباشرة.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="main">
+        <section class="hero">
+          <div class="bio">
+            <h2>أهلاً — أنا محرر فيديو ومصمم موشن</h2>
+            <p class="lead">متخصص في تريلرات، تيزرات، وإعلانات قصيرة لصالح براندات ومحلات. أعمل على After Effects، Premiere، وDaVinci Resolve.</p>
+            <div class="cta">
+              <a class="btn" href="#gallery">عرض الأعمال</a>
+              <a class="btn" href="#contact" style="background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.06)">تواصل</a>
+            </div>
+          </div>
+          <div style="width:160px;text-align:center">
+            <img src="PLACEHOLDER-PROFILE.jpg" alt="profile" style="width:120px;height:120px;border-radius:12px;object-fit:cover;display:block;margin:0 auto"/>
+            <div style="color:var(--muted);margin-top:8px">Video Editor</div>
+          </div>
+        </section>
+
+        <section id="gallery" style="margin-top:20px">
+          <h3>أعمال مختارة</h3>
+          <div class="gallery" id="galleryGrid">
+            <!-- استبدل الفيديوهات / الصور بالروابط الخاصة بك -->
+            <div class="card"><video controls src="VIDEO1.mp4"></video><div style="margin-top:8px;color:var(--muted);font-size:13px">مشروع 1 — تيزر</div></div>
+            <div class="card"><video controls src="VIDEO2.mp4"></video><div style="margin-top:8px;color:var(--muted);font-size:13px">مشروع 2 — إعلان</div></div>
+            <div class="card"><video controls src="VIDEO3.mp4"></video><div style="margin-top:8px;color:var(--muted);font-size:13px">مشروع 3 — موشن</div></div>
+            <div class="card"><img src="THUMB4.jpg" alt="thumb"/><div style="margin-top:8px;color:var(--muted);font-size:13px">صور / ستيل</div></div>
+          </div>
+        </section>
+
+        <section style="margin-top:18px">
+          <h3>تفاصيل الخدمة</h3>
+          <ul style="color:var(--muted)">
+            <li>مونتاج إعلانات قصيرة (15-60 ثانية)</li>
+            <li>موشن جرافيك وبنرات متحركة</li>
+            <li>تصحيح ألوان، سكنز، وتصدير جاهز للسوشيال</li>
+          </ul>
+        </section>
+
+        <footer>
+          © <span id="year"></span> MrMusic — جميع الحقوق محفوظة
+        </footer>
+      </main>
+
+      <aside class="aside">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="font-weight:700">تواصل معي</div>
+          <div style="color:var(--muted)">البريد: <a href="mailto:your@email.com">your@email.com</a></div>
+          <div style="color:var(--muted)">اتصل/واتساب: +20XXXXXXXXX</div>
+
+          <div style="margin-top:8px">
+            <div style="font-weight:700;margin-bottom:6px">تحميل CV / Showreel</div>
+            <a class="btn" href="SHOWREEL.mp4">تحميل العرض</a>
+          </div>
+
+          <div id="contact" style="margin-top:14px">
+            <div style="font-weight:700">طلب عرض</div>
+            <form class="contact" action="https://formspree.io/f/yourformid" method="POST">
+              <label>اسمك</label>
+              <input name="name" required />
+              <label>إيميل</label>
+              <input name="email" type="email" required />
+              <label>وصف المشروع</label>
+              <textarea name="message" rows="4" required></textarea>
+              <button class="btn" type="submit">أرسل</button>
+            </form>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // بسيط: استبدل العناصر PLACEHOLDER-PROFILE.jpg و VIDEO1.mp4 بروابطك
+    // نصيحة نشر سريعة:
+    // 1) أنشئ repo على GitHub وادفع ملف index.html
+    // 2) في Settings -> Pages اختَر main branch وانشر (GitHub Pages)
+    // أو استخدم Netlify / Vercel لسحب من GitHub ونشر تلقائياً.
+  </script>
+</body>
+</html>
